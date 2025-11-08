@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Form</h1>
+    <form action="http://www.example.com/subscribe.php"
+method="get">
+<p>Username:
+<input type="text" name="username" size="15"
+maxlength="30" />
+</p> </form>
+<p>Password:
+<input type="password" name="password" size="15"
+maxlength="30" />
+</p>
+<p>Gender</p>
+<p>
+    <input type="radio" name="Gender" value="Female">
+    Female
+    <input type="radio" name="Gender" value="Male">
+    Male
+</p>
+<p>Which city are you from?</p>
+<p>
+<select name="city" size="3"
+multiple="multiple">
+<option value="karachi" selected="selected">
+karachi</option>
+<option value="Lahore" selected="selected">
+Lahore</option>
+<option value="karachi" selected="selected">
+Islamabad</option>
+<option value="Rawalpindi" selected="selected">
+Rawalpindi</option>
+</p>
+<form action="http://www.example.com/upload.php"
+method="post">
+<p>Upload your file here:</p>
+<input type="file" name="user-file" /><br />
+<input type="submit" value="Upload" />
+</form>
+<form action="http://www.example.com/subscribe.php">
+<input type="submit"value="submit" />
+</form>
+</body>
+
+</html>
